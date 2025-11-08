@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Water Saver AI Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['PT Sans', 'sans-serif'],
+            },
+            colors: {
+              'aqua-deep': '#0D3B4B',
+              'aqua-medium': '#256D85',
+              'aqua-light': '#8FE3CF',
+              'aqua-fresh': '#DFF6F0',
+              'alert-red': '#FF6B6B',
+              // Dark mode colors
+              'dark-bg': '#1a202c',
+              'dark-card': '#2d3748',
+              'dark-text': '#e2e8f0',
+              'dark-subtext': '#a0aec0',
+            },
+            animation: {
+              'bg-pan': 'bg-pan 15s ease infinite',
+              'glow': 'glow 1.5s ease-in-out infinite alternate',
+              'wave': 'wave 25s cubic-bezier(0.55, 0.5, 0.45, 0.5) infinite',
+            },
+            keyframes: {
+              'bg-pan': {
+                '0%': { backgroundPosition: '0% 50%' },
+                '50%': { backgroundPosition: '100% 50%' },
+                '100%': { backgroundPosition: '0% 50%' },
+              },
+              'glow': {
+                'from': {
+                  boxShadow: '0 0 5px #FF6B6B, 0 0 10px #FF6B6B',
+                },
+                'to': {
+                  boxShadow: '0 0 20px #FF6B6B, 0 0 30px #FF6B6B',
+                },
+              },
+              'wave': {
+                '0%': { transform: 'translateX(0)' },
+                '100%': { transform: 'translateX(-1600px)' },
+              }
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.3.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "firebase/": "https://aistudiocdn.com/firebase@^10.12.3/",
+    "jspdf": "https://aistudiocdn.com/jspdf@^2.5.1",
+    "html2canvas": "https://aistudiocdn.com/html2canvas@^1.4.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-aqua-fresh dark:bg-dark-bg font-sans">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
